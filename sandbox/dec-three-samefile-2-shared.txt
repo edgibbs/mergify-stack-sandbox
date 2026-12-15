@@ -1,1 +1,2 @@
 Line 1 of dec-three-samefile-2
+Line 2 of dec-three-samefile-2
